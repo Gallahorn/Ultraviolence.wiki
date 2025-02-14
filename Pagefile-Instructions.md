@@ -1,4 +1,4 @@
-Setup Pagefile
+**Setup Pagefile**
 
 Modlists need a lot of memory, and when there is not enough available it may fail allocating more. To fix this, you'll want to have a bigger pagefile.
 
